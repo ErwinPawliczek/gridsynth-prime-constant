@@ -132,7 +132,7 @@ for p in small_primes(20000):
 check("S_p = (1 - chi_8(p)/p) * (stated factor)  and  stated factor = prod_{pi|p} (1 + chi(pi)/(q(q-1)))", ok3)
 
 # ------------------------------------------------------------------ 4
-print("\n4. the 1/L(1,chi_8) normalisation")
+print("\n4. the 1/L(1,chi_8) normalization")
 mp.mp.dps = 30
 L1 = mp.dirichlet(1, [0, 1, 0, -1, 0, -1, 0, 1])  # chi_8(n): n=1,7 -> +1; n=3,5 -> -1
 target = mp.log(1 + mp.sqrt(2)) / mp.sqrt(2)

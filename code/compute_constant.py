@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compute Erwin's constant
+"""Compute the constant C
 
     C = sqrt2/ln(1+sqrt2)
         * prod_{p = 1 mod 8} (1 + 1/(p(p-1)))^2
@@ -18,7 +18,7 @@ to 12+ digits, two independent ways:
 
 Usage:
     python compute_constant.py                 # A up to 1e8, B with 30 digits
-    python compute_constant.py --sieve-max 1e9 # reproduces the 1e9 cutoff of the original run (needs ~1 GB RAM)
+    python compute_constant.py --sieve-max 1e9 # sieve to 1e9 instead (needs ~1 GB RAM)
     python compute_constant.py --digits 50
 """
 import argparse

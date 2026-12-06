@@ -101,7 +101,7 @@ def fig_ratio():
     a.set_xlabel("size of candidate n  (log₁₀ n)")
     a.set_ylabel("primes found ÷ primes Hypothesis 8.3 expects")
     a.set_title(f"Gridsynth candidates are prime {C:.3f}× as often as assumed\n"
-                f"{(N1 + N2) / 1e6:.1f}M candidates, n up to 10⁶³, random angles, ±1 s.e.", loc="left", fontsize=12, color=INK)
+                f"{(N1 + N2) / 1e6:.1f}M candidates, mean n from 10⁴ to 10⁶³ (per group), random angles, ±1 s.e.", loc="left", fontsize=12, color=INK)
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, "img1_ratio.png"), dpi=140, facecolor="white")
     plt.close(fig)
@@ -188,7 +188,7 @@ def fig_impact():
     ax.set_xlabel("precision ε")
     ax.set_ylabel("candidates tried per synthesis")
     ax.set_title("Gridsynth tries about a third fewer candidates than its analysis assumes", loc="left", color=INK, fontsize=18, pad=30)
-    ax.text(0, 1.02, f"prime-only gridsynth, 60 random angles per precision (18 at 10⁻¹⁰⁰⁰), {sum(r['n'] for r in tab)} runs",
+    ax.text(0, 1.02, f"prime-only gridsynth, 60 random angles per precision (18 at 10⁻¹⁰⁰⁰), {sum(r['n'] for r in tab)} runs, {len(x)} reached a prime",
             transform=ax.transAxes, color=INK2, fontsize=13)
     ax.legend(frameon=False, loc="upper left", fontsize=13.5)
     ax.text(0.985, 0.05, f"measured: {pm:.2f} ± {pse:.2f} × Hypothesis 8.3\nC predicts 1/C = {1 / C:.3f}", transform=ax.transAxes,
