@@ -1,0 +1,38 @@
+{
+ "l10": 50,
+ "N": 20,
+ "wall_s": 15.779990863000421,
+ "profiled_total_s": 15.764874759999998,
+ "gridsynth_gates": {
+  "cum_s": 15.764739176,
+  "calls": 20
+ },
+ "_is_prime": {
+  "cum_s": 0.19530180100000002,
+  "calls": 1756
+ },
+ "_find_factor": {
+  "cum_s": 0.22630681900000002,
+  "calls": 1332
+ },
+ "diophantine_dyadic": {
+  "cum_s": 1.125566987,
+  "calls": 343
+ },
+ "decompose_domega_unitary": {
+  "cum_s": 5.101325365,
+  "calls": 20
+ },
+ "solve_TDGP": {
+  "cum_s": 3.330830579,
+  "calls": 5084
+ },
+ "to_upright_set_pair": {
+  "cum_s": 5.326994054,
+  "calls": 20
+ },
+ "to_upright_ellipse_pair": {
+  "cum_s": 5.304410966000001,
+  "calls": 20
+ }
+}

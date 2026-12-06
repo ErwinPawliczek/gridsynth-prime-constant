@@ -1,0 +1,6 @@
+# Exact versions used to produce the data and figures in this repository (Python 3.13).
+numpy==2.5.5
+matplotlib==3.11.2
+mpmath==1.4.1
+gmpy2==2.3.2
+pygridsynth==2.0.0

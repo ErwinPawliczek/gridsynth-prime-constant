@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this constant, derivation or data, please cite it as below."
+title: "gridsynth-prime-constant: the prime density of gridsynth candidates is C = 1.5552 times the Ross-Selinger Hypothesis 8.3 baseline"
+type: software
+authors:
+  - family-names: Pawliczek
+    given-names: Erwin
+    alias: ErwinPawliczek
+date-released: 2026-12-06
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/ErwinPawliczek/gridsynth-prime-constant"
+abstract: >-
+  Conjectural Euler-product constant C = 1.555201544601725... for the probability that the integers
+  tested for primality in the Ross-Selinger gridsynth algorithm (arXiv:1403.2975, Hypothesis 8.3) are prime,
+  relative to a random odd integer of the same size, with a heuristic local-density derivation and numerical
+  evidence from 3.9 million candidates. Code is MIT-licensed; text, data and figures are CC-BY-4.0.
+keywords:
+  - gridsynth
+  - Clifford+T synthesis
+  - Euler product
+  - Bateman-Horn heuristic
+  - Hooley constant
+  - Z[sqrt(2)]

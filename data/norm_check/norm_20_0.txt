@@ -1,0 +1,1 @@
+X=1e20 delta=1e0 mean log10 n=39.1 samples=400000 primes=14115 ratio=1.5894 +- 0.0134  (pred 1.6046)
